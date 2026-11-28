@@ -1,0 +1,3 @@
+,MAE,RMSE,WAPE %
+Weekday/hour baseline,24.96,31.723,18.879
+Random Forest,24.956,31.758,18.877
